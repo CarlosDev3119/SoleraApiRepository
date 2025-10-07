@@ -1,0 +1,6 @@
+@SoleraTest_HostAddress = http://localhost:5023
+
+GET {{SoleraTest_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
